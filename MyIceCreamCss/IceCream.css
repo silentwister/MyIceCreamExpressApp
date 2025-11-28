@@ -1,0 +1,109 @@
+
+body
+{
+    font-family: 'Comic Neue', cursive;
+    background-color: rgb( 255, 230, 240 );
+}
+
+h1 
+{
+  color: rgb( 210, 49, 129 );
+}
+
+.btn-pink 
+{
+    background-color: rgb( 254, 104, 176 );
+    color: white;
+    border: none;
+}
+
+.btn-pink:hover 
+{
+    background-color: rgb( 227, 0, 114 );
+}
+
+.btn-grey 
+{
+    background-color: rgb( 102, 85, 99 );
+    color: white;
+    border: none;
+}
+
+.btn-grey:hover 
+{
+  background-color: rgb( 255, 186, 219 );
+}
+
+.card 
+{
+    background-color: rgb( 255, 240, 244 );
+    box-shadow: 0 4px 8px rgba( 0, 0, 0, 0.1 );
+    border: none;
+    transition: transform 0.4s ease;
+}
+
+.card:hover 
+{
+    transform: scale( 1.01 );
+}
+
+.product-img 
+{
+    object-fit: cover;
+    height: 300px;
+}
+
+.col .card-title 
+{
+    background-color: rgb( 254, 117, 183 );
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    width: 160px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-text 
+{
+    color: #545454;
+}
+
+.description-box 
+{
+    background-color: #fcf0f4;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 8px rgba( 0, 0, 0, 0.05 );
+}
+
+.description-box:hover 
+{
+  transform: scale( 1.01 );
+}
+
+.navbar 
+{
+    background-color: rgb( 254, 117, 183 );
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand,
+.navbar .dropdown-item 
+{
+  color: rgb( 255, 253, 254 );
+}
+
+.navbar .nav-link:hover,
+.navbar .navbar-brand:hover,
+.navbar .dropdown-item:hover,
+.col .card-title:hover 
+{
+  background-color: rgb( 226, 2, 114 );
+  color: white;
+}
+
+/* >> Fin~
